@@ -1,0 +1,450 @@
+# ===================================
+# Delivr Platform - Master .gitignore
+# ===================================
+
+# ===================================
+# Environment & Secrets
+# ===================================
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# ===================================
+# Golang
+# ===================================
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+build/
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.txt
+coverage.html
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# ===================================
+# Node.js / JavaScript / TypeScript
+# ===================================
+# Dependencies
+node_modules/
+jspm_packages/
+bower_components/
+
+# Production builds
+.next/
+out/
+dist/
+build/
+.nuxt/
+.cache/
+.parcel-cache/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# TypeScript
+*.tsbuildinfo
+.tsbuildinfo
+
+# Next.js
+.next/
+out/
+
+# React Native
+.expo/
+.expo-shared/
+
+# ===================================
+# Python
+# ===================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+.env/
+env.bak/
+venv.bak/
+pipenv/
+poetry.lock
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# ===================================
+# Ballerina
+# ===================================
+target/
+.ballerina/
+Ballerina.lock
+
+# ===================================
+# IDEs & Editors
+# ===================================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ===================================
+# OS Files
+# ===================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===================================
+# Docker & Kubernetes
+# ===================================
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Kubernetes
+*.kubeconfig
+
+# ===================================
+# Databases
+# ===================================
+# PostgreSQL
+*.sql
+*.backup
+*.dump
+
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+
+# MongoDB
+*.bson
+
+# ===================================
+# Build Artifacts
+# ===================================
+*.tar.gz
+*.zip
+*.rar
+*.7z
+*.jar
+*.war
+*.ear
+
+# ===================================
+# Logs & Temp Files
+# ===================================
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ===================================
+# Certificates & Keys
+# ===================================
+*.crt
+*.cert
+*.csr
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+
+# ===================================
+# Cloud & Infrastructure
+# ===================================
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# AWS
+.aws/
+
+# GCP
+gcp-credentials.json
+service-account.json
+
+# Azure
+.azure/
+
+# ===================================
+# Monitoring & Analytics
+# ===================================
+# Prometheus
+prometheus_data/
+
+# Grafana
+grafana_data/
+
+# ===================================
+# Blockchain
+# ===================================
+# Hardhat
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# ===================================
+# Package Managers
+# ===================================
+# NPM
+package-lock.json
+npm-debug.log*
+
+# Yarn
+yarn.lock
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+
+# PNPM
+pnpm-lock.yaml
+
+# ===================================
+# CI/CD
+# ===================================
+.github/
+.gitlab-ci.yml
+.circleci/
+.travis.yml
+
+# ===================================
+# Mobile Development
+# ===================================
+# iOS
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+Pods/
+Podfile.lock
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+local.properties
+.gradle/
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+google-services.json
+
+# React Native
+.expo/
+.expo-shared/
+
+# ===================================
+# Project Specific
+# ===================================
+# Data directories (for local development)
+data/
+uploads/
+storage/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+data.sql
+
+# API Keys and Credentials
+*api-key*
+*api_key*
+*apikey*
+*credentials*
+*asgardeo*
+*stripe*
+*paypal*
+*google-maps*
+config/secrets.json
+config/production.json
+
+# Test data with sensitive info
+test-data/
+seed-data/
+fixtures/
+
+# Generated files
+generated/
+
+# Documentation builds
+docs/_build/
+docs/.doctrees/
+
+# API documentation
+api-docs/generated/
+
+# Local development files
+.local/
+local/
+dev/
